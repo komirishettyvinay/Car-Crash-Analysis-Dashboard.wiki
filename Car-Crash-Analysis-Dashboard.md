@@ -1,7 +1,7 @@
 This Dashboard is a comprehensive analysis of car crash data using Power BI. The dashboard provides valuable insights into various aspects of car crashes, such as collision types, primary causes, crash locations, and seasonal patterns. This document will guide you through the purpose, setup, structure, and insights available within the dashboard.
 
 
-Table of Contents
+### Table of Contents
 Project Purpose
 Dataset Overview
 Dashboard Setup
