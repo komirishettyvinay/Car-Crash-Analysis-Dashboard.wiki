@@ -2,20 +2,20 @@ This Dashboard is a comprehensive analysis of car crash data using Power BI. The
 
 
 ### Table of Contents
-Project Purpose
-Dataset Overview
-Dashboard Setup
-Dashboard Components and Visuals
-Total Crashes
-Average Crashes
-Year Filter
-Crashes by Weekend vs. Weekday
-Crashes by Time of Year
-Reported Location
-Crashes by Collision Type
-Crashes by Collision Type & Primary Factor
-Key Insights
-Conclusion
+1. Project Purpose
+2. Dataset Overview
+3. Dashboard Setup
+4. Dashboard Components and Visuals
+    * Total Crashes
+    * Average Crashes
+    * Year Filter
+    * Crashes by Weekend vs. Weekday
+    * Crashes by Time of Year
+    * Reported Location
+    * Crashes by Collision Type
+    * Crashes by Collision Type & Primary Factor
+5. Key Insights
+6. Conclusion
 1. Project Purpose
 The primary goal of this dashboard is to provide insights into car crash data to help stakeholders, such as traffic authorities, city planners, and policymakers, understand factors contributing to crashes. By analyzing patterns and trends, this dashboard can support the development of preventive strategies to reduce crash rates and enhance road safety.
 
